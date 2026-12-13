@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-brain"
+version = "0.2.0"
+description = "Predict how one person will rate unfamiliar questions from a short interview."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "pandas>=2,<4",
+    "scikit-learn>=1.4,<2",
+]
+
+[project.optional-dependencies]
+# Only needed to rebuild the frozen MiniLM item vectors (python -m brain.encode)
+# and for the optional encoder studies.
+encoders = ["onnxruntime>=1.17", "tokenizers>=0.15"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+brain = "brain.cli:main"
+
+[tool.setuptools]
+# The research studies and result files live beside the package and are used
+# from a checkout. Install with `pip install -e .` to keep them reachable.
+packages = ["brain"]
+
+[tool.setuptools.package-data]
+brain = ["*.csv", "*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "studies"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".data", ".venv"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "I", "B", "UP"]
+ignore = [
+    "B905",  # zip(strict=...) is used where it matters
+    "UP031",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Research studies keep their original style; only correctness rules apply.
+"studies/**" = ["I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["brain", "studies"]

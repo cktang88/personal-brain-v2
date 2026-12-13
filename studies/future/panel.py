@@ -7,9 +7,8 @@ import pandas as pd
 
 from brain.data import ROOT, fetch, load
 from brain.design import probes
-from brain.encode import vectors
 from brain.evaluate import selected
-from brain.model import Task, fit
+from brain.model import fit
 from brain.select import configuration
 
 BASE = ("https://huggingface.co/datasets/LLM-Digital-Twin/Twin-2K-500-Mega-Study/resolve/"

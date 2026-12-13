@@ -2,7 +2,7 @@
 import numpy as np
 from brain.principles import Assessment, Contrast, center, regress
 from .data import HERE
-from .packets import pairings, rules
+from .packets import pairings
 
 DEV = 96
 

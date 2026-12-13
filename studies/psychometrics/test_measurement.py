@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 
 from brain.data import load
-from brain.graded import Bank, CATEGORIES, GRID, PRIOR, calibrate, gain, objective
+from brain.graded import Bank, CATEGORIES, PRIOR, calibrate, gain, objective
 from studies.psychometrics.measurement import HERE, Transfer, keys, replay
 
 
