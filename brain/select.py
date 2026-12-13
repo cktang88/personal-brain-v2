@@ -1,6 +1,5 @@
 """Model selection confined to development participants AND development domains."""
 import json
-from pathlib import Path
 
 import numpy as np
 import pandas as pd

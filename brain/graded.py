@@ -5,7 +5,6 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.special import expit, logsumexp, softmax
 
-
 GRID = np.linspace(-5, 5, 61)
 PRIOR = softmax(-.5*GRID**2)
 CATEGORIES = np.arange(1, 6)

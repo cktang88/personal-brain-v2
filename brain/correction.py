@@ -1,7 +1,7 @@
 """A prediction first, then an interview designed to expose its mistakes."""
 import numpy as np
-from scipy.special import softmax
 from scipy.optimize import minimize
+from scipy.special import softmax
 
 
 class Challenge:

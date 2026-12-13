@@ -1,6 +1,6 @@
 """A portable interview state for questions with no known response distribution."""
-from dataclasses import dataclass
 import argparse
+from dataclasses import dataclass
 
 import numpy as np
 

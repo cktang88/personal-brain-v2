@@ -8,10 +8,10 @@ import json
 
 import numpy as np
 import pandas as pd
-from sklearn.neural_network import MLPRegressor
 from sklearn.linear_model import Ridge
+from sklearn.neural_network import MLPRegressor
 
-from .data import load, ROOT
+from .data import ROOT, load
 from .design import probes
 from .encode import vectors
 from .evaluate import interval, mse, selected
@@ -108,7 +108,7 @@ def run(name):
             neural.save(path)
             neural = Portable.read(path)
             if name == "twin":
-                from studies.future.panel import source, FILES, fetch
+                from studies.future.panel import FILES, fetch, source
                 _, ids, subset, _, hist, order, future, t_sub = source()
                 assert list(neural.probes) == list(panel.items.index[panel.columns("source")[order[:16]]])
                 truth = pd.read_csv(fetch("followup.csv",FILES),skiprows=[1,2],
