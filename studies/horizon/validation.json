@@ -1,0 +1,54 @@
+{
+  "config": {
+    "digest": "e3f94034083aa6de7ac3ffae7874090fbbbb1416e0f679dd4476abdfa379a67c",
+    "seed": 17425,
+    "budgets": [
+      4,
+      16,
+      48
+    ],
+    "reps": [
+      3,
+      24
+    ],
+    "source_hash": "812828bc8545631f774d2120ffdb0a92360620e645251257cb20dbc176d4bfae"
+  },
+  "pooled": "flexible",
+  "candidate": "shared",
+  "selected": {
+    "linear": 1.0,
+    "flexible": 10.0,
+    "side": 0.1,
+    "calibration": 0.3,
+    "shared": 0.3,
+    "hierarchy": 1.0,
+    "library": 1.0
+  },
+  "pooled_validation_nll": {
+    "linear_1.0": 0.50908331353686,
+    "flexible_1.0": 0.48361399056009696,
+    "flexible_10.0": 0.48278012343916943,
+    "flexible_100.0": 0.48384545209955676
+  },
+  "protocol_validation_nll": {
+    "maximize": 3.1522849432174334,
+    "linear": 0.5379715035712479,
+    "flexible": 0.5224291445460207,
+    "side_0.1": 0.5233269885389589,
+    "side_0.3": 0.5267043698336104,
+    "side_1.0": 0.5361979314650155,
+    "calibration_0.1": 0.4792285092737059,
+    "calibration_0.3": 0.47464984476687483,
+    "calibration_1.0": 0.4814452855377024,
+    "shared_0.1": 0.4723377091354038,
+    "shared_0.3": 0.46564639001519204,
+    "shared_1.0": 0.47354256421102686,
+    "hierarchy_0.5": 0.47267182185494766,
+    "hierarchy_1.0": 0.47206759027654743,
+    "hierarchy_2.0": 0.47636017683863835,
+    "library_0.25": 0.4787403964147017,
+    "library_0.5": 0.47185794658266433,
+    "library_1.0": 0.4688492876119616,
+    "scratch_1.0": 0.5119055145661089
+  }
+}

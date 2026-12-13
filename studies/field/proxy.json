@@ -1,0 +1,90 @@
+{
+  "training_people": 1300,
+  "test_people": 458,
+  "scores": {
+    "no_person": {
+      "individual_mse": 4.94525479441583,
+      "raw_mse": 14.01338274987152,
+      "gain_of_field_ci": [
+        -0.1970631786131564,
+        0.01997133659413862
+      ]
+    },
+    "raw_points": {
+      "individual_mse": 4.9570574606832745,
+      "raw_mse": 13.963365996609154,
+      "gain_of_field_ci": [
+        -0.11588121224038259,
+        -0.04373756373809229
+      ]
+    },
+    "changes": {
+      "individual_mse": 4.9591046112117425,
+      "raw_mse": 13.963237812573079,
+      "gain_of_field_ci": [
+        -0.10771102262337393,
+        -0.04683175904685585
+      ]
+    },
+    "field": {
+      "individual_mse": 5.037100557711187,
+      "raw_mse": 14.023846825763233,
+      "gain_of_field_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "unshrunk": {
+      "individual_mse": 5.798185166428311,
+      "raw_mse": 14.797051289731247,
+      "gain_of_field_ci": [
+        0.49520182608168106,
+        1.0366363455492644
+      ]
+    },
+    "same_object_early_oracle": {
+      "individual_mse": 3.9336879974773793,
+      "raw_mse": 3.9399563318777293,
+      "gain_of_field_ci": [
+        -1.5760133919552712,
+        -0.6121522818498856
+      ]
+    }
+  },
+  "domains": {
+    "bicycles": {
+      "no_person": 3.020501084536516,
+      "raw_points": 3.6162694159241413,
+      "changes": 3.6690304881483726,
+      "field": 4.1639767353581805,
+      "unshrunk": 6.706264724587181,
+      "same_object_early_oracle": 3.853004691695413
+    },
+    "alcohol": {
+      "no_person": 5.260317429982896,
+      "raw_points": 5.084451285600734,
+      "changes": 5.036098210889661,
+      "field": 5.034925820239207,
+      "unshrunk": 6.326361616219527,
+      "same_object_early_oracle": 3.4195149685149975
+    },
+    "plants": {
+      "no_person": 6.074665800311506,
+      "raw_points": 5.906331757480409,
+      "changes": 5.913078907095224,
+      "field": 5.832050304429517,
+      "unshrunk": 5.375808093838155,
+      "same_object_early_oracle": 4.713175924244886
+    },
+    "pesticides": {
+      "no_person": 5.425534862832408,
+      "raw_points": 5.2211773837278175,
+      "changes": 5.218210838713719,
+      "field": 5.117449370817836,
+      "unshrunk": 4.7843062310683875,
+      "same_object_early_oracle": 3.749056405454216
+    }
+  },
+  "observed_ratings": 6,
+  "target_coordinates": 1
+}

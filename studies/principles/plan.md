@@ -1,0 +1,25 @@
+# Do personally authored distinctions generalize?
+
+This exploratory record precedes scoring on PRISM. The data are the [PRISM Alignment Project](https://arxiv.org/abs/2404.16019). New people, new prompts and new judgments relative to the prior studies. We inspected the schema, frequencies, lengths and a few examples of feedback. No outcomes will be used in generating any text features.
+
+## Case definition
+
+Use each person's last conversation. Input evidence consists of a pre-conversation wish list and open comments from up to three earlier conversations of **other types**, at least two, with different prompts from the target. No target feedback, follow-up turns, selections or ratings. Other conversation types do not guarantee distinct subject matter. Restrict to conversations free of dataset flags for PII, moderation and non-English text. Keep 10–225 words of evidence in total, opening prompts up to 720 characters, at least two distinct replies, and total candidate length at most 2,600 characters. Deduplicate exact normalized target prompts and take the first 288 by a fixed salted hash of user ID. The first 96 are calibration, and the next 192 are for evaluation. All records from these people and overlapping normalized opening prompts are excluded from external model fitting.
+
+## Independent stages
+
+- Withhold the target prompt and answers from the rule author. Convert each person's earlier statements to a single discriminating preference, with a trigger when relevant. Record strength and one supporting statement. Rules are model hypotheses. The person did not sign off on them.
+- Pair participants within the calibration and evaluation splits by conversation format and evidence length, without using ratings or target content. For each target a separate model sees the prompt, response texts and the two rules with ownership hidden, and estimates both general quality and how each candidate satisfies each rule. Randomize rule order and remove answer position and model identity. The direct comparator receives the original evidence instead of the rules and predicts independently.
+- A local statistical learner uses the calibration people to estimate how much an individual departure from the average evaluation is worth. Explicitly test whether the **difference between applying this person's rule and another person's rule to the very same outputs** predicts residual rankings, conditional on the population prediction. The strongest comparisons use no target labels for test people. Numerical history is an additional channel and must be reported separately.
+
+## Decision
+
+Primary outcome is squared error of relative scores after removing each person's overall mean, per person, on the 0–100 scale. Also report strict pair order accuracy, top-choice accuracy, losses against the swapped-person control and residual direction on cases where rules predict opposite directions. A tie in a person's ratings earns no ranking credit or penalty and remains in squared error. Use disjoint-pair bootstrap intervals. Require a reduction in relative score MSE of 5% against the strongest simple control and evidence of gain over a direct model using the same inputs before declaring a large effect. The 5% criterion is a research goal. No significance claim across datasets or comparisons. Failure to improve on controls is a result.
+
+## Estimator fixed before inspecting test performance
+
+Use an explicitly selected gpt-6.3-astra agent for each text stage. Discarded first drafts from sessions with unspecified variant are excluded. The primary model fits three coefficients across calibration participants. Center each option set and regress human rating deviations on general quality divided by 25, mean rule satisfaction, and half the signed difference in rule satisfaction. Sum the mean squared errors of the 96 calibration participants and add a penalty of 1 times squared coefficient length, with 4 instead of 1 on the signed difference. Report a symmetric fit omitting the difference, a frozen ownership swap, quality alone, personal rule alone with quality, and calibrated direct predictions. Secondary alternatives include a separate penalty for strong violations, a purely behavioral forecast and a blend. Neither the sign of the fitted personal coefficient nor use of extra history may be assumed beneficial.
+
+## Behavioral check
+
+Before inspecting evaluation scores, add a second test. Take the last two eligible history chats per person. Apply the same two rules and general quality, again blind to ownership and scores. Estimate independently whether the person's rule explains the way they departed from the generic forecast in those earlier decisions. Use those residuals as evidence about the weight of the personal contrast. A control puts someone else's behavioral evidence in the same slot. This test uses additional numeric ratings and the earlier candidate texts. Rules were inferred from feedback about these conversations, so within-history fit is no test of generalization. It is the next conversation that counts.

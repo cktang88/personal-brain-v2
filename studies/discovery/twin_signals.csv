@@ -1,0 +1,53 @@
+item,text,axis1,axis2,axis3,axis4,axis5,axis6
+QID25_1,I see myself as someone who Is talkative,0.333,-0.480,0.427,-0.118,1.724,-0.502
+QID25_3,I see myself as someone who Does a thorough job,0.033,-0.309,-0.829,0.217,-0.422,-0.644
+QID25_4,"I see myself as someone who Is depressed, blue",0.596,0.199,-1.781,-0.465,0.359,-1.070
+QID25_5,"I see myself as someone who Is original, comes up with new ideas",0.015,1.714,-0.738,-0.914,0.659,-0.461
+QID25_6,I see myself as someone who Is reserved,0.021,-0.264,0.300,-0.245,-1.853,0.769
+QID25_7,I see myself as someone who Is helpful and unselfish with others,-0.578,0.171,0.134,-0.584,0.102,-0.138
+QID25_8,I see myself as someone who Can be somewhat careless,1.781,-0.592,-0.479,0.241,3.002,2.804
+QID25_9,"I see myself as someone who Is relaxed, handles stress well",-1.511,0.418,1.124,1.984,1.510,0.274
+QID25_10,I see myself as someone who Is curious about many different things,-0.071,-0.663,-0.802,0.392,0.826,-0.491
+QID25_11,I see myself as someone who Is full of energy,-0.289,0.869,0.472,0.258,-1.301,0.580
+QID25_12,I see myself as someone who Starts quarrels with others,-1.129,-0.377,-0.898,1.588,-0.647,0.367
+QID25_13,I see myself as someone who Is a reliable worker,0.190,-0.933,-0.378,0.126,0.261,-0.008
+QID25_14,I see myself as someone who Can be tense,1.905,0.317,-1.972,0.610,-1.947,0.752
+QID25_16,I see myself as someone who Generates a lot of enthusiasm,0.659,1.055,0.159,-1.112,-0.130,1.251
+QID25_17,I see myself as someone who Has a forgiving nature,-1.011,-0.818,2.688,-2.253,1.431,1.455
+QID25_19,I see myself as someone who Worries a lot,3.493,-1.697,-0.647,-1.667,-0.846,0.130
+QID25_20,I see myself as someone who Has an active imagination,0.146,0.097,-1.060,-0.268,0.151,-0.285
+QID25_21,I see myself as someone who Tends to be quiet,0.493,-0.177,-0.121,0.172,-0.957,1.036
+QID25_23,I see myself as someone who Tends to be lazy,1.372,-1.207,-0.509,0.079,1.996,1.391
+QID25_25,I see myself as someone who Is inventive,-0.090,2.320,-0.666,-0.457,1.234,-0.101
+QID25_26,I see myself as someone who Has an assertive personality,0.731,2.280,-0.205,2.990,-0.242,0.692
+QID25_28,I see myself as someone who Perseveres until the task is finished,-0.834,0.099,-0.737,0.650,-0.495,-0.631
+QID25_30,"I see myself as someone who Values artistic, aesthetic experiences",-0.988,1.459,-1.387,-2.200,0.230,-0.582
+QID25_31,"I see myself as someone who Is sometimes shy, inhibited",-0.211,-1.081,-0.864,-0.895,-0.111,0.706
+QID25_32,I see myself as someone who Is considerate and kind to almost everyone,-0.038,-0.504,0.194,-1.285,0.191,-0.956
+QID25_33,I see myself as someone who Does things efficiently,0.292,0.087,0.439,0.089,-0.799,-0.624
+QID25_34,I see myself as someone who Remains calm in tense situations,-0.205,0.645,0.395,1.005,0.999,-0.241
+QID25_36,"I see myself as someone who Is outgoing, sociable",-1.829,0.870,1.727,-1.039,-0.098,0.839
+QID25_38,I see myself as someone who Makes plans and follows through with them,-1.198,-0.214,-0.397,0.456,-1.015,-0.472
+QID25_41,I see myself as someone who Has few artistic interests,-0.073,-1.705,1.330,1.100,-1.841,1.873
+QID25_42,I see myself as someone who Likes to cooperate with others,-0.555,-1.044,0.214,-0.982,-0.937,-0.107
+QID235_1,It is important to me that the products I use do not harm the environment.,-0.579,0.341,0.101,-1.022,-0.212,-0.144
+QID235_2,I consider the potential environmental impact of my actions when making many of my decisions.,0.118,0.372,-0.233,-0.504,1.035,-0.142
+QID235_3,My purchase habits are affected by my concern for our environment.,-0.690,0.599,-0.228,-1.294,0.137,-0.670
+QID235_4,I am concerned about wasting the resources of our planet.,0.089,-0.217,-1.133,0.066,0.196,-0.925
+QID235_5,I would describe myself as environmentally responsible.,0.160,0.227,0.054,-0.438,0.673,0.450
+QID235_6,I am willing to be inconvenienced in order to take actions that are more environmentally friendly.,0.112,0.560,-0.744,-0.211,0.600,-0.040
+QID237_1,My beliefs about myself often conflict with one another.,0.112,1.274,0.389,0.286,0.385,-0.574
+QID237_2,On one day I might have one opinion of myself and on another day I might have a different opinion.,1.589,1.014,1.169,-0.143,-0.032,-0.425
+QID237_4,Sometimes I feel that I am not really the person that I appear to be.,1.577,1.062,1.717,0.623,-0.397,-0.562
+QID237_5,"When I think about the kind of person I have been in the past, I'm not sure what I was really like.",0.565,0.587,1.011,0.329,0.734,-0.235
+QID237_6,I seldom experience conflict between the different aspects of my personality.,-0.256,-1.451,0.885,-0.048,-1.127,-1.780
+QID237_8,My beliefs about myself seem to change very frequently.,1.350,1.162,1.870,0.578,-0.617,-0.785
+QID237_9,"If I were asked to describe my personality, my description might end up being different from one day to another day.",0.676,0.962,1.096,0.473,-0.054,0.212
+QID237_10,"Even if I wanted to, I don't think I would tell someone what I'm really like.",0.986,0.511,1.197,1.097,-0.165,-0.140
+QID237_11,"In general, I have a clear sense of who I am and what I am.",0.049,-1.052,-1.039,0.460,-0.176,0.289
+QID237_12,It is often hard for me to make up my mind about things because I don't really know what I want.,0.858,-0.167,1.057,-0.891,0.254,0.657
+QID239_1,"When I am in the car listening to the radio, I often check other stations to see if something better is playing, even if I am relatively satisfied with what I’m listening to.",0.690,0.427,1.249,-1.185,-0.796,0.072
+QID239_2,"No matter how satisfied I am with my job, it’s only right for me to be on the lookout for better opportunities.",0.587,0.419,-1.057,1.012,1.100,0.375
+QID239_3,I often find it difficult to shop for a gift for a friend.,-2.252,-1.715,-0.420,1.465,0.892,0.955
+QID239_4,"When shopping, I have a hard time finding clothing that I really love.",0.650,-1.740,1.325,0.972,0.472,-0.321
+QID239_5,"No matter what I do, I have the highest standards for myself.",-0.917,1.729,-0.915,-0.851,-1.688,4.228

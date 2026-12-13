@@ -1,0 +1,295 @@
+{
+  "twin": {
+    "people": 458,
+    "items": 62,
+    "projected_trace": [
+      {
+        "proposal": "endpoint_1",
+        "weight": 0.4,
+        "rank_gain": 0.00930944023585003,
+        "check_gain": 0.0004483130675132263,
+        "accepted": true
+      },
+      {
+        "proposal": "endpoint_3",
+        "weight": 0.4,
+        "rank_gain": 0.0054653524682326165,
+        "check_gain": -0.0005563343387255837,
+        "accepted": false
+      }
+    ],
+    "joint_trace": [
+      {
+        "proposal": "alternatives",
+        "weight": 0.4,
+        "rank_gain": 0.01734506426555942,
+        "check_gain": 0.006837546574255103,
+        "accepted": true
+      },
+      {
+        "proposal": "endpoint_1",
+        "weight": 0.4,
+        "rank_gain": 0.010164118775657064,
+        "check_gain": 0.005088711797262558,
+        "accepted": true
+      },
+      {
+        "proposal": "endpoint_4",
+        "weight": 0.4,
+        "rank_gain": 0.003721983944329,
+        "check_gain": 0.0020110837188153886,
+        "accepted": true
+      }
+    ],
+    "sham_width": 2.0,
+    "sham_repeats": 32,
+    "scores": {
+      "fixed": {
+        "mse": 1.23708116703447,
+        "gain_of_dynamic": {
+          "mean": -0.0040661631922581905,
+          "low": -0.008307133195766068,
+          "high": 1.76971646889426e-05
+        }
+      },
+      "fixed_plus_qwen": {
+        "mse": 1.2372691050124278,
+        "gain_of_dynamic": {
+          "mean": -0.003878225214300606,
+          "low": -0.007541580106899853,
+          "high": -0.0002387343369076432
+        }
+      },
+      "all_rubrics": {
+        "mse": 1.2471344280739447,
+        "gain_of_dynamic": {
+          "mean": 0.005987097847216457,
+          "low": 0.0014706154196432305,
+          "high": 0.010226262359719672
+        }
+      },
+      "projected": {
+        "mse": 1.2381474038543254,
+        "gain_of_dynamic": {
+          "mean": -0.002999926372402869,
+          "low": -0.0063710229736360785,
+          "high": 0.0003756950231891255
+        }
+      },
+      "dynamic": {
+        "mse": 1.241147330226728,
+        "gain_of_dynamic": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "sham_selection": {
+        "mse": 1.2370188646301297,
+        "gain_of_dynamic": {
+          "mean": -0.004128465596598272,
+          "low": -0.008074507216582467,
+          "high": -0.00040590062645584065
+        }
+      },
+      "matched_width": {
+        "mse": 1.2378310337982594,
+        "gain_of_dynamic": {
+          "mean": -0.00331629642846879,
+          "low": -0.007499549676074582,
+          "high": 0.0007090239467675059
+        }
+      }
+    },
+    "gain_over_fixed_by_block": {
+      "individualism": {
+        "mean": -0.00101348940635866,
+        "low": -0.006165414995653903,
+        "high": 0.004018148944736858
+      },
+      "minimalism": {
+        "mean": -0.0108616588652298,
+        "low": -0.024129749038403422,
+        "high": 0.002103094957466736
+      },
+      "policy": {
+        "mean": 0.0012214332536184202,
+        "low": -0.0022683900245275583,
+        "high": 0.004820768839038818
+      },
+      "values": {
+        "mean": -0.004929051789723247,
+        "low": -0.011866155710271255,
+        "high": 0.0015962506597203847
+      }
+    },
+    "identity": {
+      "fixed": {
+        "pairs": 229,
+        "matched_distance": 0.05902925842775317,
+        "swap_cost": {
+          "mean": 0.08735101504482719,
+          "low": 0.06836863588506857,
+          "high": 0.11062525820630001
+        },
+        "pattern_assignment": {
+          "mean": 0.6899563318777293,
+          "low": 0.6288209606986899,
+          "high": 0.7510917030567685
+        }
+      },
+      "dynamic": {
+        "pairs": 229,
+        "matched_distance": 0.05902925842775317,
+        "swap_cost": {
+          "mean": 0.10220040714370589,
+          "low": 0.07925990957551564,
+          "high": 0.1293758222241013
+        },
+        "pattern_assignment": {
+          "mean": 0.6812227074235808,
+          "low": 0.6200873362445415,
+          "high": 0.74235807860262
+        }
+      }
+    }
+  },
+  "taste": {
+    "people": 250,
+    "items": 19,
+    "projected_trace": [
+      {
+        "proposal": "Qwen_3",
+        "weight": 0.4,
+        "rank_gain": 0.005283133363202739,
+        "check_gain": 0.003401397500148109,
+        "accepted": true
+      },
+      {
+        "proposal": "Qwen_6",
+        "weight": 0.4,
+        "rank_gain": 0.006154025653521706,
+        "check_gain": -0.007420837739256631,
+        "accepted": false
+      }
+    ],
+    "joint_trace": [
+      {
+        "proposal": "Qwen_3",
+        "weight": 0.4,
+        "rank_gain": 0.005283133363202739,
+        "check_gain": 0.003401397500148109,
+        "accepted": true
+      },
+      {
+        "proposal": "Qwen_6",
+        "weight": 0.4,
+        "rank_gain": 0.006154025653521706,
+        "check_gain": -0.007420837739256631,
+        "accepted": false
+      }
+    ],
+    "sham_width": 1.8125,
+    "sham_repeats": 32,
+    "scores": {
+      "fixed": {
+        "mse": 1.3223671445645315,
+        "gain_of_dynamic": {
+          "mean": 0.004538967127867881,
+          "low": 2.3190384877432926e-05,
+          "high": 0.009000856678779857
+        }
+      },
+      "fixed_plus_qwen": {
+        "mse": 1.3228505640275494,
+        "gain_of_dynamic": {
+          "mean": 0.005022386590885562,
+          "low": 0.0004800917415883723,
+          "high": 0.009377658426624726
+        }
+      },
+      "all_rubrics": {
+        "mse": 1.3393074726291816,
+        "gain_of_dynamic": {
+          "mean": 0.021479295192517893,
+          "low": 0.012580347563153314,
+          "high": 0.03062251283212733
+        }
+      },
+      "projected": {
+        "mse": 1.3178281774366638,
+        "gain_of_dynamic": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "dynamic": {
+        "mse": 1.3178281774366638,
+        "gain_of_dynamic": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "sham_selection": {
+        "mse": 1.3233749400726533,
+        "gain_of_dynamic": {
+          "mean": 0.005546762635989422,
+          "low": 0.0012266301730093332,
+          "high": 0.009791369917699817
+        }
+      },
+      "matched_width": {
+        "mse": 1.322751011332686,
+        "gain_of_dynamic": {
+          "mean": 0.004922833896022159,
+          "low": 0.0003352668416185722,
+          "high": 0.009431734669853737
+        }
+      }
+    },
+    "gain_over_fixed_by_block": {
+      "movies": {
+        "mean": 0.0018304773688200182,
+        "low": -0.00018178912153686322,
+        "high": 0.004111487457593332
+      },
+      "spending": {
+        "mean": 0.009162962651614044,
+        "low": -0.002736036854785566,
+        "high": 0.02064770623482924
+      }
+    },
+    "identity": {
+      "fixed": {
+        "pairs": 125,
+        "matched_distance": 0.07670210723964246,
+        "swap_cost": {
+          "mean": 0.0991108293086059,
+          "low": 0.06634954970560965,
+          "high": 0.1367858055552642
+        },
+        "pattern_assignment": {
+          "mean": 0.68,
+          "low": 0.6000000000000001,
+          "high": 0.7600000000000002
+        }
+      },
+      "dynamic": {
+        "pairs": 125,
+        "matched_distance": 0.07670210723964246,
+        "swap_cost": {
+          "mean": 0.11157417949622023,
+          "low": 0.07573623294142362,
+          "high": 0.15115770068105727
+        },
+        "pattern_assignment": {
+          "mean": 0.704,
+          "low": 0.6240000000000001,
+          "high": 0.7840000000000001
+        }
+      }
+    }
+  }
+}

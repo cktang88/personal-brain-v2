@@ -1,0 +1,352 @@
+{
+  "test_people": 458,
+  "reference_people": 1300,
+  "scores": {
+    "field": {
+      "individual_mse": 5.037100557711187,
+      "raw_mse": 14.023846825763233,
+      "gain_over_field": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": -0.09184576329535687,
+        "ci95": [
+          -0.1970631786131564,
+          0.01997133659413862
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": -0.08004309702791268,
+        "ci95": [
+          -0.11588121224038259,
+          -0.04373756373809229
+        ]
+      },
+      "rps": 0.1872008191718199,
+      "rps_gain_over_field": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "rps_gain_over_no_person": {
+        "mean": 0.001623024652916153,
+        "low": 0.00027394793680848747,
+        "high": 0.002973539315725177
+      }
+    },
+    "raw_points": {
+      "individual_mse": 4.9570574606832745,
+      "raw_mse": 13.963365996609154,
+      "gain_over_field": {
+        "mean": 0.08004309702791268,
+        "ci95": [
+          0.0437375637380923,
+          0.11588121224038259
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": -0.011802666267444195,
+        "ci95": [
+          -0.08821930958870357,
+          0.06782457125723518
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "rbf": {
+      "individual_mse": 4.90916635323082,
+      "raw_mse": 13.909495456089545,
+      "gain_over_field": {
+        "mean": 0.12793420448036752,
+        "ci95": [
+          0.06495955302384347,
+          0.19018590339922908
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": 0.036088441185010645,
+        "ci95": [
+          -0.04382502560678454,
+          0.11516146382029967
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": 0.04789110745245484,
+        "ci95": [
+          0.0065982467140220935,
+          0.08833998609179673
+        ]
+      }
+    },
+    "raw_points_penalty_03": {
+      "individual_mse": 4.959021269763728,
+      "raw_mse": 13.964591906371703,
+      "gain_over_field": {
+        "mean": 0.07807928794745944,
+        "ci95": [
+          0.04266823993834384,
+          0.11296344599593511
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": -0.013766475347897433,
+        "ci95": [
+          -0.09107860398572495,
+          0.06682688364266257
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": -0.001963809080453238,
+        "ci95": [
+          -0.002903770973388431,
+          -0.0010007757758711655
+        ]
+      }
+    },
+    "rbf_contrast_only": {
+      "individual_mse": 4.90944184227082,
+      "raw_mse": 13.911905219368277,
+      "gain_over_field": {
+        "mean": 0.12765871544036678,
+        "ci95": [
+          0.07184515521583774,
+          0.18270850078344875
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": 0.0358129521450099,
+        "ci95": [
+          -0.03830812722098566,
+          0.11261333006701502
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": 0.0476156184124541,
+        "ci95": [
+          0.011184222677290068,
+          0.08343200822769457
+        ]
+      }
+    },
+    "rules": {
+      "individual_mse": 4.936619342877388,
+      "raw_mse": 13.973356626591977,
+      "gain_over_field": {
+        "mean": 0.10048121483379902,
+        "ci95": [
+          -0.01058250280978794,
+          0.21272266281432467
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": 0.00863545153844214,
+        "ci95": [
+          -0.10889620787781099,
+          0.12528389149952218
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": 0.020438117805886336,
+        "ci95": [
+          -0.08112637153555768,
+          0.12277595290051557
+        ]
+      }
+    },
+    "no_person": {
+      "individual_mse": 4.94525479441583,
+      "raw_mse": 14.01338274987152,
+      "gain_over_field": {
+        "mean": 0.09184576329535687,
+        "ci95": [
+          -0.01997133659413861,
+          0.1970631786131564
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": 0.011802666267444195,
+        "ci95": [
+          -0.06782457125723518,
+          0.08821930958870358
+        ]
+      },
+      "rps": 0.18882384382473608,
+      "rps_gain_over_field": {
+        "mean": -0.001623024652916153,
+        "low": -0.002973539315725177,
+        "high": -0.000273947936808486
+      },
+      "rps_gain_over_no_person": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      }
+    },
+    "classes": {
+      "individual_mse": 4.970210001633912,
+      "raw_mse": 14.129387340852785,
+      "gain_over_field": {
+        "mean": 0.06689055607727479,
+        "ci95": [
+          0.0016334463424181546,
+          0.1323431258290573
+        ]
+      },
+      "gain_over_no_person": {
+        "mean": -0.024955207218082087,
+        "ci95": [
+          -0.11981397265001316,
+          0.07065020737219381
+        ]
+      },
+      "gain_over_raw_points": {
+        "mean": -0.013152540950637892,
+        "ci95": [
+          -0.06748216598943566,
+          0.04089278072492874
+        ]
+      },
+      "rps": 0.1901328830824888,
+      "rps_gain_over_field": {
+        "mean": -0.0029320639106688905,
+        "low": -0.004058630689643362,
+        "high": -0.0018340021961724981
+      },
+      "rps_gain_over_no_person": {
+        "mean": -0.001309039257752738,
+        "low": -0.002441565570015326,
+        "high": -0.00019988576855731253
+      }
+    }
+  },
+  "domains": {
+    "bicycles": {
+      "field": 4.1639767353581805,
+      "raw_points": 3.6162694159241413,
+      "rbf": 3.4404076899451312,
+      "raw_points_penalty_03": 3.6298287572357273,
+      "rbf_contrast_only": 3.4465354686805254,
+      "rules": 3.452816283061764,
+      "no_person": 3.0205010845365154,
+      "classes": 3.660063760507293
+    },
+    "alcohol": {
+      "field": 5.034925820239206,
+      "raw_points": 5.084451285600734,
+      "rbf": 5.09714281674864,
+      "raw_points_penalty_03": 5.084353345437627,
+      "rbf_contrast_only": 5.04709966886127,
+      "rules": 5.310501675368272,
+      "no_person": 5.260317429982895,
+      "classes": 5.074918591739863
+    },
+    "plants": {
+      "field": 5.832050304429517,
+      "raw_points": 5.906331757480408,
+      "rbf": 5.874464409062124,
+      "raw_points_penalty_03": 5.90375080035121,
+      "rbf_contrast_only": 5.897128679935343,
+      "rules": 5.820153441070589,
+      "no_person": 6.074665800311506,
+      "classes": 5.905704342519576
+    },
+    "pesticides": {
+      "field": 5.117449370817836,
+      "raw_points": 5.2211773837278175,
+      "rbf": 5.224650497167379,
+      "raw_points_penalty_03": 5.218152176030351,
+      "rbf_contrast_only": 5.247003551606152,
+      "rules": 5.163005972008943,
+      "no_person": 5.425534862832408,
+      "classes": 5.24015331176892
+    }
+  },
+  "rule_coefficients": {
+    "bicycles": {
+      "Any extreme risk triggers a warning.": 0.4827628377588194,
+      "High risk triggers a warning unless benefit is also high.": 0.2688678008323078,
+      "One high benefit with little risk suffices.": -0.34998641115141227,
+      "The person sees danger in every case.": 0.925449621545777,
+      "The person sees net benefit in every case.": -0.1105047670424787,
+      "The person sees both strong net benefit and strong net harm.": -0.046342030107378106,
+      "Benefit and risk can both be very high.": -0.31456225129877574,
+      "Risk and benefit always balance.": 0.08458679924994435
+    },
+    "alcohol": {
+      "Any extreme risk triggers a warning.": 0.24269716474577005,
+      "High risk triggers a warning unless benefit is also high.": 0.4656847295245068,
+      "One high benefit with little risk suffices.": -0.11817326135312194,
+      "The person sees danger in every case.": -0.45799398249158235,
+      "The person sees net benefit in every case.": -0.8251848683767952,
+      "The person sees both strong net benefit and strong net harm.": 1.0010218899555998,
+      "Benefit and risk can both be very high.": -0.3249828441896842,
+      "Risk and benefit always balance.": 0.008145293243872332
+    },
+    "plants": {
+      "Any extreme risk triggers a warning.": 0.10748086715741238,
+      "High risk triggers a warning unless benefit is also high.": 0.10785793859686092,
+      "One high benefit with little risk suffices.": -0.05046597395924638,
+      "The person sees danger in every case.": -0.1295886296250734,
+      "The person sees net benefit in every case.": -0.15743881993307554,
+      "The person sees both strong net benefit and strong net harm.": 0.4583512089297489,
+      "Benefit and risk can both be very high.": -0.10681901407084363,
+      "Risk and benefit always balance.": -0.05363304299827167
+    },
+    "pesticides": {
+      "Any extreme risk triggers a warning.": 0.012277031906981085,
+      "High risk triggers a warning unless benefit is also high.": 0.37463631353243343,
+      "One high benefit with little risk suffices.": -0.07666297722179549,
+      "The person sees danger in every case.": -0.1527241928891607,
+      "The person sees net benefit in every case.": -0.1355810726090382,
+      "The person sees both strong net benefit and strong net harm.": 0.45524418296309344,
+      "Benefit and risk can both be very high.": -0.0420080585114016,
+      "Risk and benefit always balance.": -0.06829128736391236
+    }
+  },
+  "sign_disagreements": {
+    "rules": {
+      "cases": 576,
+      "all_cases": 1832,
+      "individual_squared_error": {
+        "rules": 5.508294124739866,
+        "field": 5.199081250695122,
+        "no_person": 5.280180047577279
+      }
+    },
+    "rbf": {
+      "cases": 264,
+      "all_cases": 1832,
+      "individual_squared_error": {
+        "rbf": 4.7442446842689865,
+        "field": 4.674480629111078,
+        "no_person": 4.712849357257477
+      }
+    },
+    "classes": {
+      "cases": 395,
+      "all_cases": 1832,
+      "individual_squared_error": {
+        "classes": 5.323612910919536,
+        "field": 5.102014049942479,
+        "no_person": 5.188806733739835
+      }
+    }
+  }
+}
