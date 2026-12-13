@@ -58,7 +58,7 @@ def sonnet55():
                    "outputs_claude_sonnet_5_5.tar.gz",
                    "5f16131a9a3f4e4ee1b601d6ad867d1dbfb5220b34d7bc36297898d5dc5e2c1b")
     columns = [p + str(j + 1) for p, size in zip(ITEMS.values(), (10, 4, 4)) for j in range(size)]
-    draws = []
+    draws, ids = [], None
     with tarfile.open(file) as tar:
         for name in ["greedy", "sample_1", "sample_2", "sample_3", "sample_4", "sample_5"]:
             member = (f"claude_sonnet_5_5/full_text_compact2/csv/{name}_ans/"

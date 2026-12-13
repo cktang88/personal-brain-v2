@@ -3,10 +3,8 @@ import unittest
 
 import numpy as np
 
-from brain.correction import Challenge
 from brain.data import load
 from brain.narrative import normalize, voices, gram, leave_one_out, orthogonal
-from studies.reversals.run import Replay
 from .correct import inputs
 from .correction_packets import remaining
 

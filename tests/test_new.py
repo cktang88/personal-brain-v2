@@ -1,17 +1,17 @@
 """Separation, portability, numerical identities and ties using human panels."""
-from dataclasses import replace
 import unittest
+from dataclasses import replace
 
 import numpy as np
 import pandas as pd
 
 from brain.data import load
 from brain.discovery import residual_modes
-from brain.rank_design import ranking_bank,coverage
-from brain.relations import example, Interview
-from studies.discovery.run import prepare, train, predict
-from studies.reversals.run import auc_influence, Replay, Repeated
+from brain.rank_design import coverage, ranking_bank
+from brain.relations import Interview, example
+from studies.discovery.run import predict, prepare, train
 from studies.reversals.links import estimates, transfer
+from studies.reversals.run import Repeated, Replay, auc_influence
 
 
 class DiscoveryTests(unittest.TestCase):

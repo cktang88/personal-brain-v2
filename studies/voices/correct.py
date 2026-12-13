@@ -6,7 +6,7 @@ import pandas as pd
 
 from brain.correction import Challenge
 from brain.data import load
-from brain.evaluate import interval,mse
+from brain.evaluate import interval
 from brain.model import solve
 from brain.narrative import standardize
 from studies.reversals.run import HERE as REV

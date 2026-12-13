@@ -1,0 +1,383 @@
+{
+  "twin": {
+    "traits": {
+      "4": {
+        "local": 1.2859621511693862,
+        "semcov_local_order": 1.2840821288250786,
+        "semcov_plan": 1.2562933713456226,
+        "semcov_identity_plan": 1.2562933713456226,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.2786683367622231,
+        "semcov_local_order": 1.262672881116499,
+        "semcov_plan": 1.243890453815626,
+        "semcov_identity_plan": 1.2483692288072392,
+        "identity_chosen": [
+          "age"
+        ]
+      },
+      "16": {
+        "local": 1.2613016025642276,
+        "semcov_local_order": 1.2441278594290088,
+        "semcov_plan": 1.246147717972277,
+        "semcov_identity_plan": 1.2508438724526798,
+        "identity_chosen": [
+          "age",
+          "female",
+          "education",
+          "liberal"
+        ]
+      }
+    },
+    "green": {
+      "4": {
+        "local": 1.3773038405512292,
+        "semcov_local_order": 1.3817907637102613,
+        "semcov_plan": 1.3351035233066102,
+        "semcov_identity_plan": 1.2840616325064855,
+        "identity_chosen": [
+          "liberal"
+        ]
+      },
+      "8": {
+        "local": 1.3587093255163831,
+        "semcov_local_order": 1.3530967224640016,
+        "semcov_plan": 1.317914302859081,
+        "semcov_identity_plan": 1.2691455296888003,
+        "identity_chosen": [
+          "liberal",
+          "party_dem",
+          "age"
+        ]
+      },
+      "16": {
+        "local": 1.3475825331211837,
+        "semcov_local_order": 1.3176080430914157,
+        "semcov_plan": 1.3211297802545097,
+        "semcov_identity_plan": 1.2519134911230825,
+        "identity_chosen": [
+          "liberal",
+          "party_dem",
+          "age",
+          "south",
+          "attendance_never"
+        ]
+      }
+    },
+    "self_concept": {
+      "4": {
+        "local": 1.6026162222846554,
+        "semcov_local_order": 1.6083526540889357,
+        "semcov_plan": 1.577790034458859,
+        "semcov_identity_plan": 1.577790034458859,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.578890046246942,
+        "semcov_local_order": 1.5944129495547301,
+        "semcov_plan": 1.5652446101131847,
+        "semcov_identity_plan": 1.5652446101131847,
+        "identity_chosen": []
+      },
+      "16": {
+        "local": 1.5685760208940334,
+        "semcov_local_order": 1.572593705957107,
+        "semcov_plan": 1.5636862837134948,
+        "semcov_identity_plan": 1.575109145783851,
+        "identity_chosen": [
+          "liberal",
+          "age"
+        ]
+      }
+    },
+    "maximizing": {
+      "4": {
+        "local": 1.7007622281094041,
+        "semcov_local_order": 1.6346589201455874,
+        "semcov_plan": 1.6238894505743493,
+        "semcov_identity_plan": 1.6238894505743493,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.706586433803004,
+        "semcov_local_order": 1.6087918792566034,
+        "semcov_plan": 1.6113111196043384,
+        "semcov_identity_plan": 1.618900064056944,
+        "identity_chosen": [
+          "age"
+        ]
+      },
+      "16": {
+        "local": 1.6928980554731006,
+        "semcov_local_order": 1.5998489680980172,
+        "semcov_plan": 1.6024153524557085,
+        "semcov_identity_plan": 1.5965470083096711,
+        "identity_chosen": [
+          "age"
+        ]
+      }
+    },
+    "cognition": {
+      "4": {
+        "local": 1.2388185218547916,
+        "semcov_local_order": 1.194075452295503,
+        "semcov_plan": 1.167674604125049,
+        "semcov_identity_plan": 1.167674604125049,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.2171292851640987,
+        "semcov_local_order": 1.1624898059041706,
+        "semcov_plan": 1.1381254290166964,
+        "semcov_identity_plan": 1.1456368949443079,
+        "identity_chosen": [
+          "education",
+          "age"
+        ]
+      },
+      "16": {
+        "local": 1.2036068127908726,
+        "semcov_local_order": 1.1437480455761402,
+        "semcov_plan": 1.1375713745132294,
+        "semcov_identity_plan": 1.1389105207946593,
+        "identity_chosen": [
+          "education",
+          "age"
+        ]
+      }
+    },
+    "empathy": {
+      "4": {
+        "local": 1.1288224319032523,
+        "semcov_local_order": 1.1077464778149078,
+        "semcov_plan": 1.0619580510777409,
+        "semcov_identity_plan": 1.0619580510777409,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.113029980847206,
+        "semcov_local_order": 1.070198614215919,
+        "semcov_plan": 1.0631118330646685,
+        "semcov_identity_plan": 1.0631118330646685,
+        "identity_chosen": []
+      },
+      "16": {
+        "local": 1.1208056905230703,
+        "semcov_local_order": 1.0761647139460593,
+        "semcov_plan": 1.054316916970642,
+        "semcov_identity_plan": 1.0579038012228887,
+        "identity_chosen": [
+          "age"
+        ]
+      }
+    },
+    "uniqueness": {
+      "4": {
+        "local": 1.5077747731663003,
+        "semcov_local_order": 1.4943582429746285,
+        "semcov_plan": 1.4503684414952012,
+        "semcov_identity_plan": 1.4503684414952012,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.4849010992761416,
+        "semcov_local_order": 1.4775563129274105,
+        "semcov_plan": 1.4441110907991486,
+        "semcov_identity_plan": 1.4441110907991486,
+        "identity_chosen": []
+      },
+      "16": {
+        "local": 1.4623407068631706,
+        "semcov_local_order": 1.420575662947574,
+        "semcov_plan": 1.4361446967939053,
+        "semcov_identity_plan": 1.4301688505276269,
+        "identity_chosen": [
+          "household"
+        ]
+      }
+    },
+    "closure": {
+      "4": {
+        "local": 1.140561873731275,
+        "semcov_local_order": 1.1153238383227762,
+        "semcov_plan": 1.1134681579852295,
+        "semcov_identity_plan": 1.1134681579852295,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.1393848911725244,
+        "semcov_local_order": 1.1094031132006357,
+        "semcov_plan": 1.123315867756091,
+        "semcov_identity_plan": 1.123296036291613,
+        "identity_chosen": [
+          "age"
+        ]
+      },
+      "16": {
+        "local": 1.1310425329424985,
+        "semcov_local_order": 1.1170204278286087,
+        "semcov_plan": 1.1320793068582324,
+        "semcov_identity_plan": 1.1293062489671963,
+        "identity_chosen": [
+          "age"
+        ]
+      }
+    },
+    "MEAN": {
+      "4": {
+        "local": 1.3728277553462866,
+        "semcov_local_order": 1.35254855977221,
+        "semcov_plan": 1.3233182042960827,
+        "semcov_identity_plan": 1.316937967946067
+      },
+      "8": {
+        "local": 1.3596624248485654,
+        "semcov_local_order": 1.3298277848299962,
+        "semcov_plan": 1.3133780883786044,
+        "semcov_identity_plan": 1.3097269109707383
+      },
+      "16": {
+        "local": 1.3485192443965195,
+        "semcov_local_order": 1.3114609283592413,
+        "semcov_plan": 1.3116864286915,
+        "semcov_identity_plan": 1.303837867397707
+      }
+    }
+  },
+  "taste": {
+    "interests": {
+      "4": {
+        "local": 1.8172791911796162,
+        "semcov_local_order": 1.820115983246789,
+        "semcov_plan": 1.8278113116628014,
+        "semcov_identity_plan": 1.7944079138145366,
+        "identity_chosen": [
+          "female"
+        ]
+      },
+      "8": {
+        "local": 1.8258062464987697,
+        "semcov_local_order": 1.8231710766939109,
+        "semcov_plan": 1.8166066143164603,
+        "semcov_identity_plan": 1.77715553599919,
+        "identity_chosen": [
+          "female",
+          "education"
+        ]
+      },
+      "16": {
+        "local": 1.8090498586399986,
+        "semcov_local_order": 1.802374969938665,
+        "semcov_plan": 1.7876315009588108,
+        "semcov_identity_plan": 1.7657138526496987,
+        "identity_chosen": [
+          "female",
+          "education",
+          "city"
+        ]
+      }
+    },
+    "outlook": {
+      "4": {
+        "local": 1.4838971748103933,
+        "semcov_local_order": 1.4614375777617146,
+        "semcov_plan": 1.4475757694616613,
+        "semcov_identity_plan": 1.4423164144926262,
+        "identity_chosen": [
+          "female"
+        ]
+      },
+      "8": {
+        "local": 1.475521487810151,
+        "semcov_local_order": 1.4492725990360198,
+        "semcov_plan": 1.433735857483148,
+        "semcov_identity_plan": 1.44228763538831,
+        "identity_chosen": [
+          "female"
+        ]
+      },
+      "16": {
+        "local": 1.450735236626922,
+        "semcov_local_order": 1.4336413830053578,
+        "semcov_plan": 1.435843917540601,
+        "semcov_identity_plan": 1.4324830433440552,
+        "identity_chosen": [
+          "female",
+          "age"
+        ]
+      }
+    },
+    "music": {
+      "4": {
+        "local": 1.4250308146329247,
+        "semcov_local_order": 1.41879102383657,
+        "semcov_plan": 1.3708228404988234,
+        "semcov_identity_plan": 1.3708228404988234,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.426090568245736,
+        "semcov_local_order": 1.4074477231265161,
+        "semcov_plan": 1.3536417867663881,
+        "semcov_identity_plan": 1.3536417867663881,
+        "identity_chosen": []
+      },
+      "16": {
+        "local": 1.364060795781543,
+        "semcov_local_order": 1.3601348907906823,
+        "semcov_plan": 1.3441579814735272,
+        "semcov_identity_plan": 1.3439664331596135,
+        "identity_chosen": [
+          "female",
+          "age"
+        ]
+      }
+    },
+    "fears": {
+      "4": {
+        "local": 1.685576356868885,
+        "semcov_local_order": 1.6769417616071542,
+        "semcov_plan": 1.6405972059733365,
+        "semcov_identity_plan": 1.6405972059733365,
+        "identity_chosen": []
+      },
+      "8": {
+        "local": 1.6511271787651052,
+        "semcov_local_order": 1.6436754508831035,
+        "semcov_plan": 1.6335844080095547,
+        "semcov_identity_plan": 1.6335844080095547,
+        "identity_chosen": []
+      },
+      "16": {
+        "local": 1.6020078766127468,
+        "semcov_local_order": 1.6092383612198913,
+        "semcov_plan": 1.5985425148780947,
+        "semcov_identity_plan": 1.5924249075243382,
+        "identity_chosen": [
+          "female"
+        ]
+      }
+    },
+    "MEAN": {
+      "4": {
+        "local": 1.6029458843729547,
+        "semcov_local_order": 1.594321586613057,
+        "semcov_plan": 1.5717017818991559,
+        "semcov_identity_plan": 1.5620360936948308
+      },
+      "8": {
+        "local": 1.5946363703299404,
+        "semcov_local_order": 1.5808917124348876,
+        "semcov_plan": 1.5593921666438877,
+        "semcov_identity_plan": 1.5516673415408608
+      },
+      "16": {
+        "local": 1.5564634419153025,
+        "semcov_local_order": 1.5513474012386492,
+        "semcov_plan": 1.5415439787127585,
+        "semcov_identity_plan": 1.5336470591694265
+      }
+    }
+  }
+}

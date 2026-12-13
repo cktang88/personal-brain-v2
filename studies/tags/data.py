@@ -118,16 +118,16 @@ def episodes(r, t, begins, catalogue):
         later = later.sort_values(["timestamp", "movieId"]).iloc[:32]
         h = History(
             int(u),
-            lookup.loc[source.movieId].to_numpy(),
-            source.rating.to_numpy(float),
+            lookup.loc[source.movieId].to_numpy(copy=True),
+            source.rating.to_numpy(float, copy=True),
             [
                 sorted(set(known.tag[(known.movieId == m) & (known.timestamp <= stamp)]))
                 for m, stamp in zip(source.movieId, source.stamp)
             ],
-            lookup.loc[later.movieId].to_numpy(),
-            later.rating.to_numpy(float),
+            lookup.loc[later.movieId].to_numpy(copy=True),
+            later.rating.to_numpy(float, copy=True),
             cutoff,
-            later.timestamp.to_numpy(),
+            later.timestamp.to_numpy(copy=True),
         )
         (dev if isdev else test).append(h)
     return dev, test

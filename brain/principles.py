@@ -4,6 +4,7 @@ A semantic interpreter supplies ratings of the options. No interpreter sees whic
 criterion belongs to the person being predicted. This module uses only numbers.
 """
 from dataclasses import dataclass
+
 import numpy as np
 
 
