@@ -1,0 +1,4 @@
+k=2: selected gain 0.0976; mean R^2(delta ~ gender) 0.18; gain if delta replaced by its gender-group average 0.0410
+k=16: selected gain 0.1198; mean R^2(delta ~ gender) 0.17; gain if delta replaced by its gender-group average 0.0455
+oracle fit-cohort mean 1.3658; oracle gender-specific mean 1.2969
+prior + oracle gender offset: 1.3231 (prior 1.3920)

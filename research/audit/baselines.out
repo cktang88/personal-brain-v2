@@ -1,0 +1,184 @@
+{
+ "twin": {
+  "prior": 1.3021220584553088,
+  "selected": 1.2138897633884043,
+  "const_3": 1.9452275867267643,
+  "const_mean_prior": 1.6440057421596532,
+  "const_fit_source_grandmean": 1.7436409084875995,
+  "const_oracle_target_grandmean_fitcohort": 1.6441063873599442,
+  "oracle_fit_mean": 1.2526762963883815,
+  "oracle_test_mean_insample": 1.2486788181372246,
+  "prior_quality": {
+   "source": {
+    "n": 68,
+    "corr": 0.9550318647083819,
+    "bias": 0.12712669683257916,
+    "rmse": 0.2618663768105091,
+    "sd_true": 0.683952237792835,
+    "sd_prior": 0.5469540538511635
+   },
+   "dev": {
+    "n": 65,
+    "corr": 0.9706027661727904,
+    "bias": 0.1097514792899408,
+    "rmse": 0.21780365981427724,
+    "sd_true": 0.7251560327779355,
+    "sd_prior": 0.633622066437812
+   },
+   "test": {
+    "n": 62,
+    "corr": 0.9321381664768827,
+    "bias": -0.01602375877110766,
+    "rmse": 0.23049064597115843,
+    "sd_true": 0.6272201343716203,
+    "sd_prior": 0.548787804265275
+   }
+  },
+  "prior_recal_on_source_coef": [
+   1.1942432393206266,
+   -0.7798411113143898
+  ],
+  "prior_recal_on_source": 1.3145901756180103,
+  "prior_plus_source_bias": 1.3194589742847345,
+  "shift_beta_dev": 0.4,
+  "prior+shift(beta=1.0)": 1.28150816530774,
+  "prior+shift(beta=0.4)": 1.2575300184142055,
+  "prior+shift(best beta on test, oracle)": [
+   1.253457123763134,
+   0.55
+  ],
+  "prior+shift(dev beta, random 16)": 1.296821346583985,
+  "prior+shift(dev beta, all sources)": 1.2771390500772695,
+  "oracle_fit_mean+shift(dev beta)": 1.2078514587755946,
+  "oracle_fit_mean+selected_delta": 1.1630845443147912,
+  "gain_selected_vs_shift_CI": {
+   "mean": 0.04364025502580121,
+   "low": 0.029908078986824863,
+   "high": 0.05722533547066998
+  },
+  "gain_prior_vs_shift_CI": {
+   "mean": 0.04459204004110352,
+   "low": 0.03340376119089254,
+   "high": 0.057692527920468084
+  },
+  "decomp": {
+   "prior": {
+    "total_cell": 1.3021276970808064,
+    "item_bias2": 0.05350635397721743,
+    "person_level": 0.14218175921794224,
+    "remainder": 1.106439583885647
+   },
+   "selected": {
+    "total_cell": 1.2137733468533352,
+    "item_bias2": 0.05481494601197134,
+    "person_level": 0.08637066187129054,
+    "remainder": 1.0725877389700733
+   },
+   "shift": {
+    "total_cell": 1.257510051921739,
+    "item_bias2": 0.05362132247790132,
+    "person_level": 0.0974498852329413,
+    "remainder": 1.1064388442108966
+   },
+   "oracle_mean": {
+    "total_cell": 1.2526083822986869,
+    "item_bias2": 0.003987039195097815,
+    "person_level": 0.14218175921794227,
+    "remainder": 1.106439583885647
+   }
+  },
+  "mean_abs_avg_delta_per_target": 0.008703165470632705,
+  "avg_delta_overall": -0.007207059499602723
+ },
+ "taste": {
+  "prior": 1.3920357275541797,
+  "selected": 1.2722654033678973,
+  "const_3": 1.8439545923632612,
+  "const_mean_prior": 1.7070622562598445,
+  "const_fit_source_grandmean": 1.7867261717188854,
+  "const_oracle_target_grandmean_fitcohort": 1.7050009980215504,
+  "oracle_fit_mean": 1.3657508203730253,
+  "oracle_test_mean_insample": 1.3544712509190326,
+  "prior_quality": {
+   "source": {
+    "n": 87,
+    "corr": 0.8016685060502101,
+    "bias": 0.18779432677144767,
+    "rmse": 0.40791013936553194,
+    "sd_true": 0.5608164328869494,
+    "sd_prior": 0.5864795399327053
+   },
+   "dev": {
+    "n": 29,
+    "corr": 0.9790113300845339,
+    "bias": 0.12630195282769394,
+    "rmse": 0.1746139636080054,
+    "sd_true": 0.5742854173859747,
+    "sd_prior": 0.5332689219923671
+   },
+   "test": {
+    "n": 19,
+    "corr": 0.9604738580733679,
+    "bias": -0.03653441551556511,
+    "rmse": 0.15824017953765945,
+    "sd_true": 0.5522605095170018,
+    "sd_prior": 0.521982158661787
+   }
+  },
+  "prior_recal_on_source_coef": [
+   0.7665891839508605,
+   0.5765590237159071
+  ],
+  "prior_recal_on_source": 1.475449539900545,
+  "prior_plus_source_bias": 1.444986370192333,
+  "shift_beta_dev": 0.4,
+  "prior+shift(beta=1.0)": 1.3855676938078487,
+  "prior+shift(beta=0.4)": 1.3552650998251465,
+  "prior+shift(best beta on test, oracle)": [
+   1.3533608633934686,
+   0.5
+  ],
+  "prior+shift(dev beta, random 16)": 1.3746906329361035,
+  "prior+shift(dev beta, all sources)": 1.3658627130380665,
+  "oracle_fit_mean+shift(dev beta)": 1.3298470075859599,
+  "oracle_fit_mean+selected_delta": 1.2459588327116498,
+  "gain_selected_vs_shift_CI": {
+   "mean": 0.08299969645724935,
+   "low": 0.05641662178244857,
+   "high": 0.10841341971000971
+  },
+  "gain_prior_vs_shift_CI": {
+   "mean": 0.036770627729032904,
+   "low": 0.02160956423217958,
+   "high": 0.05424667701462355
+  },
+  "decomp": {
+   "prior": {
+    "total_cell": 1.3927117212249207,
+    "item_bias2": 0.03758841579849818,
+    "person_level": 0.16578991200066445,
+    "remainder": 1.1893333934257582
+   },
+   "selected": {
+    "total_cell": 1.2725765304338674,
+    "item_bias2": 0.03501586347371666,
+    "person_level": 0.12738577153404806,
+    "remainder": 1.1101748954261028
+   },
+   "shift": {
+    "total_cell": 1.3558015125605747,
+    "item_bias2": 0.03657349462114971,
+    "person_level": 0.1299294189552579,
+    "remainder": 1.1892985989841671
+   },
+   "oracle_mean": {
+    "total_cell": 1.3664373522319786,
+    "item_bias2": 0.011314046805555995,
+    "person_level": 0.16578991200066442,
+    "remainder": 1.1893333934257582
+   }
+  },
+  "mean_abs_avg_delta_per_target": 0.018430713572785345,
+  "avg_delta_overall": 0.004515778525693991
+ }
+}

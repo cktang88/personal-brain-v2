@@ -1,0 +1,54 @@
+==================== twin
+selected                     mse 1.2139 within 0.9199 exact 0.2610 pattern 0.725 [0.664,0.782]
+style                        mse 1.2415 within 0.9331 exact 0.2494 pattern 0.537 [0.478,0.594]
+transfer_signed              mse 1.2257 within 0.9305 exact 0.2616 pattern 0.699 [0.633,0.760]
+prior+0.4*shift              mse 1.2575 within 0.9403 exact 0.2445 pattern 0.502 [0.500,0.507]
+prior+extremity*(prior-3)    mse 1.2482 within 0.9345 exact 0.2444 pattern 0.500 [0.452,0.548]
+noise                        mse 1.3378 within 0.9726 exact 0.2390 pattern 0.524 [0.459,0.590]
+  exact prior                                    0.2365  mse 1.3021
+  exact oracle fit-cohort mean                   0.2463  mse 1.2527
+  exact oracle fit-cohort MODE (target labels)   0.3327  mse 1.9263
+  exact constant 4                               0.2517  mse 1.8475
+  exact prior+0.4*shift                          0.2445  mse 1.2575
+  9-level grid values integer? True exact rate prior on 9-pt items 0.0
+  selected exact on 9-level items 0.184 vs 5-level items 0.309
+  gain vs prior: people-only CI {'mean': 0.08823229506690472, 'low': 0.06852994827185786, 'high': 0.10799638850745438}
+  gain vs prior: people x items two-way bootstrap 95% [0.0577, 0.1225]
+   block individualism  n_items 16 gain 0.0899
+   block minimalism     n_items 12 gain 0.0808
+   block policy         n_items 10 gain 0.1053
+   block values         n_items 24 gain 0.0832
+  per-target gain: total(sum over items)=5.478; top 5 items share 0.26, top 10 0.44; items with negative gain 9/62
+  corr(per-target gain, max|r| with a single source item) = 0.62
+    gain 0.350 max|r| 0.59  T: 'I value FORGIVENESS (pardoning others’ faults, being mercifu'  S: 'I see myself as someone who Has a forgiving nature'
+    gain 0.321 max|r| 0.50  T: 'I support Placing a tax on carbon emissions?'  S: 'I am willing to be inconvenienced in order to take actions t'
+    gain 0.312 max|r| 0.51  T: 'I support Federal investments to ensure a carbon-pollution f'  S: 'I am willing to be inconvenienced in order to take actions t'
+    gain 0.242 max|r| 0.35  T: 'If a co-worker gets a prize, I would feel proud'  S: 'I see myself as someone who Is helpful and unselfish with ot'
+    gain 0.203 max|r| 0.38  T: 'Winning is everything'  S: 'I never settle for second best.'
+    gain 0.203 max|r| 0.39  T: 'I value ALTRUISM (helping others in need)'  S: 'I see myself as someone who Is helpful and unselfish with ot'
+  people helped 0.679, hurt 0.321, tied 0.000
+==================== taste
+selected                     mse 1.2723 within 1.0028 exact 0.3177 pattern 0.736 [0.656,0.816]
+style                        mse 1.3556 within 1.0751 exact 0.3021 pattern 0.456 [0.376,0.532]
+transfer_signed              mse 1.2964 within 1.0210 exact 0.3165 pattern 0.728 [0.648,0.808]
+prior+0.4*shift              mse 1.3553 within 1.0777 exact 0.3039 pattern 0.504 [0.500,0.512]
+prior+extremity*(prior-3)    mse 1.3550 within 1.0758 exact 0.3049 pattern 0.548 [0.472,0.624]
+noise                        mse 1.4229 within 1.1047 exact 0.2898 pattern 0.536 [0.448,0.624]
+  exact prior                                    0.2718  mse 1.3920
+  exact oracle fit-cohort mean                   0.3248  mse 1.3658
+  exact oracle fit-cohort MODE (target labels)   0.3409  mse 2.1668
+  exact constant 4                               0.2354  mse 2.0981
+  exact prior+0.4*shift                          0.3039  mse 1.3553
+  gain vs prior: people-only CI {'mean': 0.11977032418628225, 'low': 0.08961474730665246, 'high': 0.15054973408882252}
+  gain vs prior: people x items two-way bootstrap 95% [0.0603, 0.1868]
+   block movies         n_items 12 gain 0.0771
+   block spending       n_items  7 gain 0.1925
+  per-target gain: total(sum over items)=2.281; top 5 items share 0.62, top 10 0.87; items with negative gain 0/19
+  corr(per-target gain, max|r| with a single source item) = 0.86
+    gain 0.386 max|r| 0.67  T: 'I enjoy going to large shopping centres.'  S: 'I am interested in Shopping.'
+    gain 0.335 max|r| 0.50  T: 'I spend a lot of money on my appearance.'  S: 'I am interested in Shopping.'
+    gain 0.291 max|r| 0.33  T: 'I spend a lot of money on gadgets.'  S: 'I am interested in PC Software, Hardware.'
+    gain 0.205 max|r| 0.43  T: 'I enjoy Romantic movies.'  S: "I cry when I feel down or things don't go the right way."
+    gain 0.186 max|r| 0.32  T: 'I enjoy War movies.'  S: "I cry when I feel down or things don't go the right way."
+    gain 0.181 max|r| 0.37  T: 'I enjoy Action movies.'  S: 'I am interested in Cars.'
+  people helped 0.684, hurt 0.316, tied 0.000

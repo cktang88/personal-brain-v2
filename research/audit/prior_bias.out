@@ -1,0 +1,18 @@
+twin block biases {'policy': np.float64(-0.23), 'minimalism': np.float64(-0.095), 'individualism': np.float64(0.026), 'closure': np.float64(0.027), 'traits': np.float64(0.046), 'cognition': np.float64(0.053), 'values': np.float64(0.085), 'empathy': np.float64(0.166), 'uniqueness': np.float64(0.204), 'green': np.float64(0.219), 'self_concept': np.float64(0.294), 'maximizing': np.float64(0.295)}
+  test-block mean bias -0.054; P(random 4 blocks <= obs) = 0.014 (495 combos)
+  P(|mean bias| of random block set <= |obs|) = 0.287
+  test-block MAD 0.181; P(random block set MAD <= obs) = 0.299
+  prior as shipped                         prior-only 1.3021  selected-delta 1.2139
+  prior + source/dev avg bias (+0.119)     prior-only 1.3151  selected-delta 1.2246
+  true fit mean (oracle)                   prior-only 1.2527  selected-delta 1.1631
+  prior with source/dev-like error (bias 0.119, rmse 0.241), 200 sims: prior-only MSE 1.3138 [1.2939,1.3366]
+  constant (mean of priors) 1.6440
+taste block biases {'spending': np.float64(-0.058), 'movies': np.float64(-0.024), 'music': np.float64(0.12), 'fears': np.float64(0.138), 'outlook': np.float64(0.144), 'interests': np.float64(0.262)}
+  test-block mean bias -0.041; P(random 2 blocks <= obs) = 0.067 (15 combos)
+  P(|mean bias| of random block set <= |obs|) = 0.200
+  test-block MAD 0.143; P(random block set MAD <= obs) = 0.200
+  prior as shipped                         prior-only 1.3920  selected-delta 1.2723
+  prior + source/dev avg bias (+0.172)     prior-only 1.4055  selected-delta 1.2867
+  true fit mean (oracle)                   prior-only 1.3658  selected-delta 1.2460
+  prior with source/dev-like error (bias 0.172, rmse 0.364), 200 sims: prior-only MSE 1.4880 [1.4318,1.5788]
+  constant (mean of priors) 1.7071

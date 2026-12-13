@@ -1,8 +1,8 @@
 """Algebra, information boundaries and persistence. No generated user outcomes."""
 import json
-from pathlib import Path
 import tempfile
 import unittest
+from pathlib import Path
 
 import numpy as np
 

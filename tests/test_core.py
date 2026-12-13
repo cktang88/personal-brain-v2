@@ -1,6 +1,6 @@
 """Regression checks using actual survey rows from the experiment cache."""
-from dataclasses import replace
 import unittest
+from dataclasses import replace
 
 import numpy as np
 
