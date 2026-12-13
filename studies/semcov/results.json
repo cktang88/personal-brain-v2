@@ -1,0 +1,335 @@
+{
+  "links_model": "claude-haiku-5.5",
+  "config": {
+    "twin": {
+      "rank": null,
+      "noise": 0.3,
+      "penalty": 0.1
+    },
+    "taste": {
+      "rank": 10,
+      "noise": 0.1,
+      "penalty": 0.1
+    }
+  },
+  "panels": {
+    "twin": {
+      "people": 458,
+      "targets": 62,
+      "blend_weight": 1.0,
+      "shift_beta": 0.35,
+      "dev_blend_curve": {
+        "0.0": 1.2197248417613769,
+        "0.1": 1.2124535305596966,
+        "0.2": 1.2058601251858447,
+        "0.3": 1.1999446256398205,
+        "0.4": 1.194707031921625,
+        "0.5": 1.190147344031257,
+        "0.6": 1.1862655619687175,
+        "0.7": 1.183061685734006,
+        "0.8": 1.1805357153271225,
+        "0.9": 1.178687650748067,
+        "1.0": 1.1775174919968399
+      },
+      "link_accuracy_r": 0.7691711920398686,
+      "scores": {
+        "prior": {
+          "mse": 1.3021220584553088,
+          "within": 0.9402881710831539,
+          "gain_vs_selected": {
+            "mean": -0.08823229506690472,
+            "low": -0.10799638850745437,
+            "high": -0.06852994827185786
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.12246272749293056,
+            "high": -0.05772698318084951
+          },
+          "share_better_than_selected": 0.32096069868995636,
+          "share_worse_than_selected": 0.6790393013100436
+        },
+        "prior_plus_shift": {
+          "mse": 1.26042028287441,
+          "within": 0.9402881710831539,
+          "gain_vs_selected": {
+            "mean": -0.046530519486005464,
+            "low": -0.06045810903642324,
+            "high": -0.03242184193512428
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.07445758760745184,
+            "high": -0.022271885805904924
+          },
+          "share_better_than_selected": 0.3777292576419214,
+          "share_worse_than_selected": 0.6222707423580786
+        },
+        "style": {
+          "mse": 1.2415205623971575,
+          "within": 0.9331419720343375,
+          "gain_vs_selected": {
+            "mean": -0.027630799008753378,
+            "low": -0.040385353507916735,
+            "high": -0.014795035609274131
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.05103420571000118,
+            "high": -0.005370538924655528
+          },
+          "share_better_than_selected": 0.4148471615720524,
+          "share_worse_than_selected": 0.5851528384279476
+        },
+        "selected_2q": {
+          "mse": 1.2553691486201852,
+          "within": 0.9264299968544505,
+          "gain_vs_selected": {
+            "mean": -0.04147938523178094,
+            "low": -0.05577814589232465,
+            "high": -0.02712004590783567
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.06575564964938943,
+            "high": -0.019199338216614042
+          },
+          "share_better_than_selected": 0.4192139737991266,
+          "share_worse_than_selected": 0.5807860262008734
+        },
+        "selected": {
+          "mse": 1.2138897633884043,
+          "within": 0.9199324465923854,
+          "gain_vs_selected": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "gain_vs_selected_two_way": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "share_better_than_selected": 0.0,
+          "share_worse_than_selected": 0.0
+        },
+        "semantic_covariance": {
+          "mse": 1.2026725996910301,
+          "within": 0.9004915020460279,
+          "gain_vs_selected": {
+            "mean": 0.011217163697374275,
+            "low": 0.0017088239654688856,
+            "high": 0.020887363437834133
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.002633426079343065,
+            "high": 0.02613198163923038
+          },
+          "share_better_than_selected": 0.5786026200873362,
+          "share_worse_than_selected": 0.42139737991266374
+        },
+        "blend": {
+          "mse": 1.2026725996910301,
+          "within": 0.9004915020460279,
+          "gain_vs_selected": {
+            "mean": 0.011217163697374275,
+            "low": 0.0017088239654688856,
+            "high": 0.020887363437834133
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.002633426079343065,
+            "high": 0.02613198163923038
+          },
+          "share_better_than_selected": 0.5786026200873362,
+          "share_worse_than_selected": 0.42139737991266374
+        }
+      },
+      "budgets": {
+        "2": {
+          "selected": 1.2553691486201852,
+          "semantic_covariance": 1.2521793341129832,
+          "semantic_covariance_own_plan": 1.2532584035107395
+        },
+        "4": {
+          "selected": 1.2316927660041956,
+          "semantic_covariance": 1.2234022868053815,
+          "semantic_covariance_own_plan": 1.2209983921748886
+        },
+        "8": {
+          "selected": 1.22560315793454,
+          "semantic_covariance": 1.2067052291258067,
+          "semantic_covariance_own_plan": 1.2097649072366103
+        },
+        "16": {
+          "selected": 1.2138897633884043,
+          "semantic_covariance": 1.2026725996910301,
+          "semantic_covariance_own_plan": 1.2012257636068664
+        },
+        "32": {
+          "selected": 1.2086740861652308,
+          "semantic_covariance": 1.2021619874573841,
+          "semantic_covariance_own_plan": 1.209187921207819
+        },
+        "64": {
+          "selected": 1.2125232937185013,
+          "semantic_covariance": 1.2182852977359115,
+          "semantic_covariance_own_plan": 1.217563171209623
+        }
+      }
+    },
+    "taste": {
+      "people": 250,
+      "targets": 19,
+      "blend_weight": 0.6,
+      "shift_beta": 0.55,
+      "dev_blend_curve": {
+        "0.0": 1.4364235330606383,
+        "0.1": 1.4343647492607308,
+        "0.2": 1.4326608697953491,
+        "0.3": 1.4313118946644938,
+        "0.4": 1.4303178238681649,
+        "0.5": 1.429678657406362,
+        "0.6": 1.429394395279085,
+        "0.7": 1.4294650374863347,
+        "0.8": 1.4298905840281104,
+        "0.9": 1.4306710349044118,
+        "1.0": 1.4318063901152398
+      },
+      "link_accuracy_r": 0.7261740666101157,
+      "scores": {
+        "prior": {
+          "mse": 1.3920357275541797,
+          "within": 1.0777713091775787,
+          "gain_vs_selected": {
+            "mean": -0.11977032418628225,
+            "low": -0.1505497340888225,
+            "high": -0.08961474730665246
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.18684245979817635,
+            "high": -0.06030359896650616
+          },
+          "share_better_than_selected": 0.316,
+          "share_worse_than_selected": 0.684
+        },
+        "prior_plus_shift": {
+          "mse": 1.3534819894060177,
+          "within": 1.077579446399979,
+          "gain_vs_selected": {
+            "mean": -0.0812165860381202,
+            "low": -0.10697749737874741,
+            "high": -0.05419378897601218
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.13216714358103054,
+            "high": -0.03384375166829555
+          },
+          "share_better_than_selected": 0.312,
+          "share_worse_than_selected": 0.688
+        },
+        "style": {
+          "mse": 1.35557663530878,
+          "within": 1.075081827171389,
+          "gain_vs_selected": {
+            "mean": -0.08331123194088279,
+            "low": -0.10891481361089862,
+            "high": -0.056161444547237385
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.1375085694823314,
+            "high": -0.03491444949968799
+          },
+          "share_better_than_selected": 0.324,
+          "share_worse_than_selected": 0.676
+        },
+        "selected_2q": {
+          "mse": 1.2944466117587448,
+          "within": 1.0173617589553132,
+          "gain_vs_selected": {
+            "mean": -0.02218120839084727,
+            "low": -0.04250286601442706,
+            "high": -0.0013788581971350474
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.05843161105323442,
+            "high": 0.013295639212393275
+          },
+          "share_better_than_selected": 0.436,
+          "share_worse_than_selected": 0.564
+        },
+        "selected": {
+          "mse": 1.2722654033678973,
+          "within": 1.0027585820048293,
+          "gain_vs_selected": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "gain_vs_selected_two_way": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "share_better_than_selected": 0.0,
+          "share_worse_than_selected": 0.0
+        },
+        "semantic_covariance": {
+          "mse": 1.269276606196385,
+          "within": 0.9999940438959698,
+          "gain_vs_selected": {
+            "mean": 0.0029887971715121956,
+            "low": -0.0028177286378085233,
+            "high": 0.008758053413705856
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.0058899658174769165,
+            "high": 0.01181609103656961
+          },
+          "share_better_than_selected": 0.532,
+          "share_worse_than_selected": 0.468
+        },
+        "blend": {
+          "mse": 1.2690365678087048,
+          "within": 1.0000491098886748,
+          "gain_vs_selected": {
+            "mean": 0.0032288355591926247,
+            "low": -0.00026033692152628465,
+            "high": 0.00671228326433971
+          },
+          "gain_vs_selected_two_way": {
+            "low": -0.0021119650271293035,
+            "high": 0.008646509810483387
+          },
+          "share_better_than_selected": 0.552,
+          "share_worse_than_selected": 0.448
+        }
+      },
+      "budgets": {
+        "2": {
+          "selected": 1.2944466117587448,
+          "semantic_covariance": 1.3032379263630438,
+          "semantic_covariance_own_plan": 1.3032379263630438
+        },
+        "4": {
+          "selected": 1.2978934024126874,
+          "semantic_covariance": 1.2995145222260547,
+          "semantic_covariance_own_plan": 1.3021588860222233
+        },
+        "8": {
+          "selected": 1.2906422435036975,
+          "semantic_covariance": 1.2876553570286065,
+          "semantic_covariance_own_plan": 1.2895498376434353
+        },
+        "16": {
+          "selected": 1.2722654033678973,
+          "semantic_covariance": 1.269276606196385,
+          "semantic_covariance_own_plan": 1.2580331845851398
+        },
+        "32": {
+          "selected": 1.2553474355202172,
+          "semantic_covariance": 1.2442845877885729,
+          "semantic_covariance_own_plan": 1.2453492185525648
+        },
+        "64": {
+          "selected": 1.245526669430241,
+          "semantic_covariance": 1.2369191848308145,
+          "semantic_covariance_own_plan": 1.2388314140944898
+        }
+      }
+    }
+  }
+}

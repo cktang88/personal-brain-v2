@@ -42,6 +42,7 @@ STEPS: tuple[Step, ...] = (
     Step("studies.voices.correct", "Learning from personal writing: corrections"),
     Step("studies.voices.revision", "Learning from personal writing: revisions"),
     Step("studies.voices.randomized", "Learning from personal writing: random selection"),
+    Step("studies.semcov.run", "Calibrated semantic covariance (frozen language-model links)"),
 )
 
 #: Single-threaded BLAS keeps results identical from run to run.
