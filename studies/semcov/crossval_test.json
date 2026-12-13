@@ -1,0 +1,317 @@
+{
+  "twin": {
+    "people": 458,
+    "items": 62,
+    "prior": {
+      "mse": 1.3021220584553088,
+      "within": 0.9402881710831539
+    },
+    "4": {
+      "local": {
+        "mse": 1.2316927660041956,
+        "within": 0.9166246537404245
+      },
+      "semcov_local_order": {
+        "mse": 1.2234022868053815,
+        "within": 0.906517212478907
+      },
+      "semcov_plan": {
+        "mse": 1.2209983921748886,
+        "within": 0.9036651448908365
+      },
+      "semcov_identity_plan": {
+        "mse": 1.199269560223475,
+        "within": 0.8873389763860202
+      },
+      "gain_vs_local": {
+        "mean": 0.03242320578072063,
+        "low": 0.021636045449553488,
+        "high": 0.04356909690858711
+      },
+      "gain_vs_local_two_way": {
+        "low": 0.009171063939534457,
+        "high": 0.058976766565245316
+      },
+      "share_better": 0.5960698689956332,
+      "share_worse": 0.4039301310043668,
+      "identity_chosen": [
+        "party_dem"
+      ],
+      "block_values": {
+        "local": 1.0894929664771116,
+        "semcov_local_order": 1.0810581524652172,
+        "semcov_plan": 1.0616109992468268,
+        "semcov_identity_plan": 1.068245043676318
+      },
+      "block_minimalism": {
+        "local": 1.4120541819501562,
+        "semcov_local_order": 1.4088232424903915,
+        "semcov_plan": 1.4254800007112072,
+        "semcov_identity_plan": 1.4262000019380987
+      },
+      "block_individualism": {
+        "local": 1.052149314609647,
+        "semcov_local_order": 1.049909266051337,
+        "semcov_plan": 1.0561314038686438,
+        "semcov_identity_plan": 1.056460249015461
+      },
+      "block_policy": {
+        "local": 1.6479856462496918,
+        "semcov_local_order": 1.6242312819158105,
+        "semcov_plan": 1.6264770626656913,
+        "semcov_identity_plan": 1.4744928771132912
+      }
+    },
+    "8": {
+      "local": {
+        "mse": 1.22560315793454,
+        "within": 0.9207264719528084
+      },
+      "semcov_local_order": {
+        "mse": 1.2067052291258067,
+        "within": 0.8999326115674143
+      },
+      "semcov_plan": {
+        "mse": 1.2097649072366103,
+        "within": 0.902979120939894
+      },
+      "semcov_identity_plan": {
+        "mse": 1.1853578048046598,
+        "within": 0.8856141903226838
+      },
+      "gain_vs_local": {
+        "mean": 0.0402453531298802,
+        "low": 0.027015254140283378,
+        "high": 0.05428487803356884
+      },
+      "gain_vs_local_two_way": {
+        "low": 0.015702413694166778,
+        "high": 0.0660980183656918
+      },
+      "share_better": 0.6375545851528385,
+      "share_worse": 0.3624454148471616,
+      "identity_chosen": [
+        "party_dem"
+      ],
+      "block_values": {
+        "local": 1.086569830474289,
+        "semcov_local_order": 1.0669963557497206,
+        "semcov_plan": 1.058722841091865,
+        "semcov_identity_plan": 1.0538142163217563
+      },
+      "block_minimalism": {
+        "local": 1.406381936631721,
+        "semcov_local_order": 1.385902439154593,
+        "semcov_plan": 1.4034828230446397,
+        "semcov_identity_plan": 1.4047085076587655
+      },
+      "block_individualism": {
+        "local": 1.0465549527236753,
+        "semcov_local_order": 1.0308498777862385,
+        "semcov_plan": 1.0299529212057839,
+        "semcov_identity_plan": 1.0334110786644413
+      },
+      "block_policy": {
+        "local": 1.6333584758191022,
+        "semcov_local_order": 1.6128698612541894,
+        "semcov_plan": 1.632158361403171,
+        "semcov_identity_plan": 1.4855080749980976
+      }
+    },
+    "16": {
+      "local": {
+        "mse": 1.2138897633884043,
+        "within": 0.9199324465923854
+      },
+      "semcov_local_order": {
+        "mse": 1.2026725996910301,
+        "within": 0.9004915020460279
+      },
+      "semcov_plan": {
+        "mse": 1.2012257636068664,
+        "within": 0.9002867189103203
+      },
+      "semcov_identity_plan": {
+        "mse": 1.1682700953655514,
+        "within": 0.8777665459845074
+      },
+      "gain_vs_local": {
+        "mean": 0.04561966802285304,
+        "low": 0.03288272944802618,
+        "high": 0.058149551719148394
+      },
+      "gain_vs_local_two_way": {
+        "low": 0.01913128267162701,
+        "high": 0.07519223090172297
+      },
+      "share_better": 0.6746724890829694,
+      "share_worse": 0.32532751091703055,
+      "identity_chosen": [
+        "party_dem",
+        "liberal"
+      ],
+      "block_values": {
+        "local": 1.0808264882062744,
+        "semcov_local_order": 1.0672374466890755,
+        "semcov_plan": 1.049021063764402,
+        "semcov_identity_plan": 1.04505278326046
+      },
+      "block_minimalism": {
+        "local": 1.3817689045581425,
+        "semcov_local_order": 1.3845539069164892,
+        "semcov_plan": 1.4182633282443087,
+        "semcov_identity_plan": 1.401921848671181
+      },
+      "block_individualism": {
+        "local": 1.0384069243270373,
+        "semcov_local_order": 1.023124080333146,
+        "semcov_plan": 1.0150223566676395,
+        "semcov_identity_plan": 1.013264737824496
+      },
+      "block_policy": {
+        "local": 1.6171561325482877,
+        "semcov_local_order": 1.6016122952617298,
+        "semcov_plan": 1.6090632578974342,
+        "semcov_identity_plan": 1.4368328843049727
+      }
+    }
+  },
+  "taste": {
+    "people": 250,
+    "items": 19,
+    "prior": {
+      "mse": 1.3920357275541797,
+      "within": 1.0777713091775787
+    },
+    "4": {
+      "local": {
+        "mse": 1.2978934024126874,
+        "within": 1.019113765145303
+      },
+      "semcov_local_order": {
+        "mse": 1.3031307444317157,
+        "within": 1.0235672223116166
+      },
+      "semcov_plan": {
+        "mse": 1.3042123296608166,
+        "within": 1.0230189134957077
+      },
+      "semcov_identity_plan": {
+        "mse": 1.3042123296608166,
+        "within": 1.0230189134957077
+      },
+      "gain_vs_local": {
+        "mean": -0.0063189272481286455,
+        "low": -0.020008592863536685,
+        "high": 0.007266506942416045
+      },
+      "gain_vs_local_two_way": {
+        "low": -0.027005725226976345,
+        "high": 0.014098504188736188
+      },
+      "share_better": 0.484,
+      "share_worse": 0.516,
+      "identity_chosen": [],
+      "block_movies": {
+        "local": 1.2484512963453394,
+        "semcov_local_order": 1.2460818702571854,
+        "semcov_plan": 1.2532228846318385,
+        "semcov_identity_plan": 1.2532228846318385
+      },
+      "block_spending": {
+        "local": 1.381998921503049,
+        "semcov_local_order": 1.4001478623627426,
+        "semcov_plan": 1.3908726153209874,
+        "semcov_identity_plan": 1.3908726153209874
+      }
+    },
+    "8": {
+      "local": {
+        "mse": 1.2906422435036975,
+        "within": 1.0121139664715555
+      },
+      "semcov_local_order": {
+        "mse": 1.2885156627162564,
+        "within": 1.0133167803544987
+      },
+      "semcov_plan": {
+        "mse": 1.2815873508452873,
+        "within": 1.0101931675542666
+      },
+      "semcov_identity_plan": {
+        "mse": 1.2891838939663962,
+        "within": 1.0150947555688876
+      },
+      "gain_vs_local": {
+        "mean": 0.0014583495373013654,
+        "low": -0.015434318335536825,
+        "high": 0.017540396644297945
+      },
+      "gain_vs_local_two_way": {
+        "low": -0.02423318522376825,
+        "high": 0.02728450405277497
+      },
+      "share_better": 0.492,
+      "share_worse": 0.508,
+      "identity_chosen": [
+        "female"
+      ],
+      "block_movies": {
+        "local": 1.246518058205018,
+        "semcov_local_order": 1.234326917033965,
+        "semcov_plan": 1.2341109209923322,
+        "semcov_identity_plan": 1.2432574896223798
+      },
+      "block_spending": {
+        "local": 1.365561097314956,
+        "semcov_local_order": 1.3806352541107363,
+        "semcov_plan": 1.362260174335319,
+        "semcov_identity_plan": 1.3672870492405913
+      }
+    },
+    "16": {
+      "local": {
+        "mse": 1.2722654033678973,
+        "within": 1.0027585820048293
+      },
+      "semcov_local_order": {
+        "mse": 1.2704078706994428,
+        "within": 1.0031568056328
+      },
+      "semcov_plan": {
+        "mse": 1.2610690383375467,
+        "within": 1.0003787853446306
+      },
+      "semcov_identity_plan": {
+        "mse": 1.2641500892365676,
+        "within": 1.0013775963928206
+      },
+      "gain_vs_local": {
+        "mean": 0.008115314131329996,
+        "low": -0.005828248423255442,
+        "high": 0.02237381714505015
+      },
+      "gain_vs_local_two_way": {
+        "low": -0.023932733212607176,
+        "high": 0.038612807773556766
+      },
+      "share_better": 0.548,
+      "share_worse": 0.452,
+      "identity_chosen": [
+        "female"
+      ],
+      "block_movies": {
+        "local": 1.22528062519617,
+        "semcov_local_order": 1.2219679553833047,
+        "semcov_plan": 1.2152556213560834,
+        "semcov_identity_plan": 1.221058231873973
+      },
+      "block_spending": {
+        "local": 1.3522552117262245,
+        "semcov_local_order": 1.35290696776061,
+        "semcov_plan": 1.3388958299224314,
+        "semcov_identity_plan": 1.3372281175159066
+      }
+    }
+  }
+}

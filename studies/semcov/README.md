@@ -38,6 +38,53 @@ The test people, test topics and 16 planned questions are the same as the local 
 - **The development estimate was optimistic.** On dev blocks the Twin gain was about 0.04, but on test it is 0.011. The interval that also resamples target questions includes zero on both panels.
 - **Calibrated correlation accuracy on test targets** is r = 0.77 (Twin) and 0.73 (taste). An oracle with the true correlations shows a large gap remains, so better relation estimates are the main lever.
 
+## How people answer: identity questions and an own question plan
+
+A respondent first understands the question, then recalls what is relevant, forms a judgment and maps it onto the scale. Two parts of that process can be modelled:
+
+- **Response style** (scale use). Some people use the ends of the scale and some agree with everything. In-sample, an extremity coefficient was large (0.50 on Twin, 0.37 on taste). A mapping layer fitted on one set of blocks did not transfer to others: Twin dev MSE went from 1.1775 to 1.1800 and taste from 1.4318 to 1.4403. It was dropped. The per-person level that style produces is already captured by conditioning.
+- **Judgment from identity.** Many attitudes are answered from who someone is, rather than reasoned item by item: party, ideology, age, sex, religion. These are ordinary multiple-choice questions in both panels ([`brain/identity.py`](../../brain/identity.py)). The language model estimates their correlations with every question from wording alone ([elicit_identity.py](elicit_identity.py), [elicit_sources.py](elicit_sources.py)), and the planner can spend interview questions on them.
+
+The decomposition of the policy block shows why item-level structure matters. Person × item variance is 0.875, against 0.293 for the person's overall level. Whether someone supports a particular policy is mostly item-specific, and partisanship is the strongest single predictor of item-specific positions.
+
+**Development: every non-test block held out in turn** ([crossval.py](crossval.py), [crossval_dev.json](crossval_dev.json)). The interview pool is the source questions outside the held-out block. Calibration uses the other non-test blocks. Only development people are scored. Mean MSE over held-out blocks:
+
+| Panel, budget | Selected local model | Semantic covariance, local order | Own plan | Own plan + identity |
+|---|---:|---:|---:|---:|
+| Twin, 4 | 1.3728 | 1.3525 | 1.3233 | **1.3169** |
+| Twin, 8 | 1.3597 | 1.3298 | 1.3134 | **1.3097** |
+| Twin, 16 | 1.3485 | 1.3115 | 1.3117 | **1.3038** |
+| Taste, 4 | 1.6029 | 1.5943 | 1.5717 | **1.5620** |
+| Taste, 8 | 1.5946 | 1.5809 | 1.5594 | **1.5517** |
+| Taste, 16 | 1.5565 | 1.5513 | 1.5415 | **1.5336** |
+
+The identity planner was best at every budget on both panels, so it was chosen before the test was run. Its largest gain was on the green block (1.348 → 1.252 at 16 questions; it asked ideology, party and age). The prediction recorded before testing was that identity questions would help most on the Twin values and policy blocks.
+
+**Test, scored once** ([crossval_test.json](crossval_test.json)). Test people and test blocks. The interview pool is all source questions plus identity questions. Calibration uses all development blocks. The selected local model uses its own question order, as in the main benchmark.
+
+| Twin-2K-500 (458 × 62) | MSE | Within | Gain vs selected [people] [people × items] | People better / worse | Identity asked |
+|---|---:|---:|---|---|---|
+| Wording prior | 1.3021 | 0.9403 | | | |
+| Selected local model, 4 | 1.2317 | 0.9166 | | | |
+| **Identity planner, 4** | **1.1993** | **0.8873** | +0.032 [+0.022, +0.044] [+0.009, +0.059] | 60% / 40% | party |
+| Selected local model, 8 | 1.2256 | 0.9207 | | | |
+| **Identity planner, 8** | **1.1854** | **0.8856** | +0.040 [+0.027, +0.054] [+0.016, +0.066] | 64% / 36% | party |
+| Selected local model, 16 | 1.2139 | 0.9199 | | | |
+| **Identity planner, 16** | **1.1683** | **0.8778** | +0.046 [+0.033, +0.058] [+0.019, +0.075] | 67% / 33% | party, ideology |
+
+| Young People Survey (250 × 19) | MSE | Within | Gain vs selected [people] [people × items] | People better / worse |
+|---|---:|---:|---|---|
+| Wording prior | 1.3920 | 1.0778 | | |
+| Selected local model, 16 | 1.2723 | 1.0028 | | |
+| Identity planner, 16 | 1.2642 | 1.0014 | +0.008 [−0.006, +0.022] [−0.024, +0.039] | 55% / 45% |
+| Likert-only own plan, 16 (not chosen) | 1.2611 | 1.0004 | | |
+
+- **On Twin, the gain is three to four times the one from semantic covariance alone, and it holds when questions are resampled too.** At 16 questions the model beats the selected model by 0.046. That is 52% of the selected model's whole gain over the wording prior (0.088). Four planned questions beat the selected model's 16.
+- **The gain is item-specific judgment, not level.** The within-topic error falls from 0.9199 to 0.8778. The selected model's within-topic gain over the prior was 0.020; this is 0.062.
+- **Policy carries it.** Policy MSE goes from 1.617 to 1.437. Values improves slightly (1.081 → 1.045), mostly from the own plan rather than identity. Minimalism gets worse (1.382 → 1.402), and individualism is flat. The pre-stated prediction held for policy and not clearly for values.
+- **Taste: no detectable gain.** Its identity questions (sex, age, education, upbringing) mostly predict which interests someone has, and the test blocks (movies, spending) have little of that structure. Both intervals include zero.
+- **What this is and isn't.** The interview asks different questions; party affiliation is one of them. The selected local model cannot use non-Likert questions, so part of the gain is the richer question set. No target answers are used in the "new" regime. The link from party to each policy item comes from the language model reading wording, calibrated on other blocks.
+
 ## What did not help (development only)
 
 - Projecting the estimates onto the reference cohort's leading factors: no gain on Twin, small on taste (kept, rank 10).
@@ -54,5 +101,7 @@ The test people, test topics and 16 planned questions are the same as the local 
 
 ```sh
 python -m studies.semcov.run       # offline: uses the frozen links_*.json
+python -m studies.semcov.crossval dev    # leave-one-block-out on non-test blocks
+python -m studies.semcov.crossval test   # one scoring pass on the test set
 python -m studies.semcov.elicit    # optional: re-ask the language model (needs OPENROUTER_API_KEY)
 ```

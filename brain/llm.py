@@ -41,6 +41,7 @@ SCALES = {
     "movies": "1 = don't enjoy at all, 5 = enjoy very much",
     "interests": "1 = not interested, 5 = very interested",
     "fears": "1 = not afraid at all, 5 = very afraid",
+    "identity": "numeric code as described",
 }
 AGREE = "1 = strongly disagree, 5 = strongly agree"
 

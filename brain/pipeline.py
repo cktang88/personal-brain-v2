@@ -18,7 +18,7 @@ from .paths import ROOT
 
 @dataclass(frozen=True)
 class Step:
-    module: str
+    module: str  # module name, optionally followed by arguments
     summary: str
     core: bool = False
 
@@ -43,6 +43,8 @@ STEPS: tuple[Step, ...] = (
     Step("studies.voices.revision", "Learning from personal writing: revisions"),
     Step("studies.voices.randomized", "Learning from personal writing: random selection"),
     Step("studies.semcov.run", "Calibrated semantic covariance (frozen language-model links)"),
+    Step("studies.semcov.crossval dev", "Semantic covariance: leave-one-block-out development"),
+    Step("studies.semcov.crossval test", "Semantic covariance with identity questions: test"),
 )
 
 #: Single-threaded BLAS keeps results identical from run to run.
@@ -67,7 +69,7 @@ def run(steps, keep_going=False, quiet=False) -> list[tuple[Step, int, float]]:
         print(f"[{i}/{len(steps)}] {step.module}: {step.summary}", flush=True)
         start = time.monotonic()
         proc = subprocess.run(
-            [sys.executable, "-m", step.module],
+            [sys.executable, "-m", *step.module.split()],  # a step may carry arguments
             cwd=ROOT,
             env=env,
             stdout=subprocess.DEVNULL if quiet else None,
